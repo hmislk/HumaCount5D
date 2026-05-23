@@ -165,6 +165,8 @@ public class LISCommunicator {
                             + ", Status: " + record.getStatus());
                 }
 
+                ResultLogger.logResults(resultsRecords);
+
             } else {
                 System.out.println("POST request failed. Response code: " + responseCode);
             }
