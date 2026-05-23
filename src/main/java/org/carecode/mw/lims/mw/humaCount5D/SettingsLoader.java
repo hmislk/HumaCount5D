@@ -21,7 +21,7 @@ public class SettingsLoader {
             String filePath = "D:\\ccmv\\settings\\HumaCount5D\\config.json";
             String jsonContent = new String(Files.readAllBytes(Paths.get(filePath)));
             System.out.println("Contents of config.json:");
-            System.out.println(jsonContent);
+//            System.out.println(jsonContent);
 
             // Now parse the JSON content
             try (FileReader reader = new FileReader(filePath)) {
